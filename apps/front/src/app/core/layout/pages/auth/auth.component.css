@@ -12,6 +12,7 @@
 .auth-backdrop {
   position: absolute;
   inset: 0 0 auto 0;
+  z-index: 0;
   height: clamp(300px, 50vh, 460px);
   background: #141d2f;
   overflow: hidden;
